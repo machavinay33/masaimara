@@ -48,26 +48,29 @@ export default function Navbar() {
           <img
             src="/images/logo.png"
             alt="Masai Mara Hyderabad logo"
-            className="h-10 sm:h-12 md:h-14 w-auto transition-transform duration-500 group-hover:scale-105 drop-shadow-sm"
+            className="h-12 sm:h-[3.25rem] md:h-14 w-auto transition-transform duration-500 group-hover:scale-105 drop-shadow-sm"
           />
-          <div className="brand-word leading-[0.85] select-none">
+          <div className="brand-word leading-[0.82] select-none">
             <div
-              className="font-display font-medium tracking-tight text-2xl sm:text-3xl md:text-4xl lg:text-[2.6rem]"
+              className="font-display font-medium tracking-tight text-[2rem] sm:text-3xl md:text-4xl lg:text-[2.6rem]"
               style={{ fontFamily: "'Fraunces', serif" }}
             >
-              <span className="c1">m</span>
-              <span className="c2">a</span>
-              <span className="c3">s</span>
-              <span className="c4">a</span>
-              <span className="c5">i</span>
-              <span className={scrolled ? 'text-mara-charcoal' : 'text-mara-charcoal'}>&nbsp;</span>
-              <span className="c6">m</span>
-              <span className="c7">a</span>
-              <span className="c8">r</span>
-              <span className="c9">a</span>
-              <span className="dot">.</span>
+              <span className="block whitespace-nowrap">
+                <span className="c1">m</span>
+                <span className="c2">a</span>
+                <span className="c3">s</span>
+                <span className="c4">a</span>
+                <span className="c5">i</span>
+              </span>
+              <span className="block whitespace-nowrap">
+                <span className="c6">m</span>
+                <span className="c7">a</span>
+                <span className="c8">r</span>
+                <span className="c9">a</span>
+                <span className="dot">.</span>
+              </span>
             </div>
-            <div className="hidden sm:block text-[0.6rem] md:text-xs tracking-[0.35em] uppercase text-mara-charcoal/70 font-body mt-0.5">
+            <div className="block text-[0.48rem] sm:text-[0.6rem] md:text-xs tracking-[0.22em] sm:tracking-[0.35em] uppercase text-mara-charcoal/70 font-body mt-1 whitespace-nowrap">
               The Spirit of Africa
             </div>
           </div>
